@@ -1,5 +1,5 @@
 # AI session record
-The candidate worked with an AI assistant in short checkpoints and ran every
+I worked with an AI assistant in short checkpoints and ran every
 command on his own laptop. Checks made before accepting code: read the SHL PDF;
 inspected the zip and found no transcripts, half-point labels and unlabeled
 test data; used file to find MP4 and mixed sample rates; decoded one MP4 and
@@ -12,3 +12,7 @@ reproduced validation metrics in test.py and asserted original order and
 1-5 prediction bounds. Suggested code from another source was rejected where
 it imported train.py into test.py, used a private wav2vec API, or could
 overwrite the best checkpoint with a worse final epoch.
+
+
+Gemini chat link: https://share.gemini.google/t5z69ArHmYn7
+Muse chat file: https://drive.google.com/file/d/1-pvUVNHm54qS99KqbK480PlIb3qP-ml1/view?usp=sharing
